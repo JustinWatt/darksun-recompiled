@@ -14,6 +14,7 @@ name=darksun-recompiled
 out=$stage/$name
 mkdir "$out"
 cp build/linux-release/dsun "$out/"
+cp recomplauncher.json "$out/"
 sh tools/stage_release_builder.sh "$out"
 archive=$name-linux-x64.tar.gz
 tar -czf "$stage/$archive" -C "$stage" "$name"

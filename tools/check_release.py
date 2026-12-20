@@ -73,7 +73,7 @@ def problems(archive_bytes: bytes) -> list:
             continue
         low = base.lower()
         binary = low.endswith(BINARY) or low == program
-        if linux and low != program and not low.endswith((".py", ".c", ".h", ".md", ".txt")):
+        if linux and low != program and not low.endswith((".py", ".c", ".h", ".md", ".txt", ".json")):
             out.append(f"{name}: unexpected file in the Linux launcher and builder sources")
             continue
         data = read()  # (every file, whatever its name: an object file, a library or a debug file names
